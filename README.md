@@ -99,3 +99,4 @@ python -m pytest -v
 ## Project Status
 
 Currently under development. The project will be built incrementally, stage by stage.
+\nCI automation test.
