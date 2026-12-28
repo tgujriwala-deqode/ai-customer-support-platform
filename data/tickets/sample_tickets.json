@@ -1,0 +1,82 @@
+[
+  {
+    "ticket_id": "TKT-001",
+    "customer_name": "Rahul",
+    "order_id": "ORD-1001",
+    "message": "My headphones arrived damaged. I want a refund.",
+    "category": "faulty_product",
+    "priority": "high"
+  },
+  {
+    "ticket_id": "TKT-002",
+    "customer_name": "Priya",
+    "order_id": "ORD-1002",
+    "message": "My order was delivered 6 days late.",
+    "category": "late_delivery",
+    "priority": "medium"
+  },
+  {
+    "ticket_id": "TKT-003",
+    "customer_name": "Amit",
+    "order_id": "ORD-1003",
+    "message": "I received the wrong shirt.",
+    "category": "wrong_product",
+    "priority": "high"
+  },
+  {
+    "ticket_id": "TKT-004",
+    "customer_name": "Neha",
+    "order_id": "ORD-1004",
+    "message": "I want to return my jacket. It does not fit.",
+    "category": "return_request",
+    "priority": "medium"
+  },
+  {
+    "ticket_id": "TKT-005",
+    "customer_name": "Karan",
+    "order_id": "ORD-1005",
+    "message": "I paid twice for the same order.",
+    "category": "payment_issue",
+    "priority": "high"
+  },
+  {
+    "ticket_id": "TKT-006",
+    "customer_name": "Anjali",
+    "order_id": "ORD-1006",
+    "message": "My refund has not arrived yet.",
+    "category": "refund_status",
+    "priority": "medium"
+  },
+  {
+    "ticket_id": "TKT-007",
+    "customer_name": "Vikram",
+    "order_id": "ORD-1007",
+    "message": "Where is my order? It has not been delivered.",
+    "category": "missing_delivery",
+    "priority": "medium"
+  },
+  {
+    "ticket_id": "TKT-008",
+    "customer_name": "Pooja",
+    "order_id": "INVALID-123",
+    "message": "My product is broken. Please refund me.",
+    "category": "faulty_product",
+    "priority": "high"
+  },
+  {
+    "ticket_id": "TKT-009",
+    "customer_name": "Rohit",
+    "order_id": "ORD-1009",
+    "message": "I received a damaged product and want a refund.",
+    "category": "faulty_product",
+    "priority": "high"
+  },
+  {
+    "ticket_id": "TKT-010",
+    "customer_name": "Sneha",
+    "order_id": null,
+    "message": "I need help with my recent purchase, but I cannot find my order number.",
+    "category": "missing_order_id",
+    "priority": "medium"
+  }
+]
