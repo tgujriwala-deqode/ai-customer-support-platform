@@ -37,14 +37,6 @@ class Policy:
     valid_to: date
     requires_approval: bool = True
 
-@dataclass
-class RefundDecision:
-    order_id: str
-    eligible: bool
-    refund_amount: Decimal
-    reason: str
-    requires_approval: bool = True
-
 
 @dataclass
 class RefundDecision:
